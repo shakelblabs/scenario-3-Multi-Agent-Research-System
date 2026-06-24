@@ -1,3 +1,6 @@
+Project made for assessment for BusinessLabs.org
+**Student ID:** 2026-2407
+
 # Multi-Agent Research System
 
 A small multi-agent research pipeline built directly on the **Anthropic Python SDK**
